@@ -22,7 +22,7 @@ public class Connectiondemo {
             System.out.println(" unnable to connect to database");
         }
 
-        System.out.println("pe ");
+        System.out.println("program starts ");
         }
 
 
