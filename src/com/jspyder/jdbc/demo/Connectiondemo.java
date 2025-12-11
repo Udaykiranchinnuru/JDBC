@@ -15,7 +15,7 @@ public class Connectiondemo {
         String password="Root@123";
         try {
             Connection connection= DriverManager.getConnection(dburl,username,password);
-            System.out.println(" database connection succesfull");
+            System.out.println(" database connection succesfully");
         } catch (SQLException e)
         {
             e.printStackTrace();

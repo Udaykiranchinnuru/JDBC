@@ -44,7 +44,7 @@ public class Demo {
             ps.setString(3, password);
 
             int rowsaffected=ps.executeUpdate();
-            System.out.println(rowsaffected+" rows added");
+            System.out.println(rowsaffected+" rows added ...");
 
         } catch (SQLException e) {
             e.printStackTrace();
